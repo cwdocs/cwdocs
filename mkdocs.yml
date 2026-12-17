@@ -6,7 +6,7 @@ edit_uri: ""
 
 copyright: Copyright &copy; 2025 Cadwork
 
-site_url: https://docs.cadwork.com/
+site_url: !ENV READTHEDOCS_CANONICAL_URL
 
 theme:
   name: material
